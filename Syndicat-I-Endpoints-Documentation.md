@@ -1,8 +1,11 @@
 ### Gestion des Appartements
 
 **POST /apartments/add**: Créer un nouvel appartement.
+
 **PATCH /apartments/update**: Modifier les détails d'un appartement.
+
 **DELETE /apartments/delete** : Supprimer un appartement.
+
 **GET /apartments**: Obtenir la liste de tous les appartements.
 **GET /apartments/:apartmentId**: Obtenir les détails d'un appartement par ID.
 ### Gestion des Paiements Mensuels
