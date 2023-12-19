@@ -1,9 +1,8 @@
-## Prisma Client Version: ^5.4.1
+## Mongoose Version: ^7.6.1
 
 **Description:**
 
-Prisma Client is an Object-Relational Mapping (ORM) tool used for database operations in the project. It provides a programmatic interface for interacting with the database. Prisma simplifies database queries, migrations, and management.
-Website: [Prisma](https://www.prisma.io/)
+Mongoose est une bibliothèque ODM (Object Data Modeling) utilisée avec MongoDB dans le projet. Elle simplifie les opérations de base de données en fournissant une interface programmatique pour interagir avec la base de données MongoDB. [Site Web : Mongoose](https://mongoosejs.com/)
 
 ### bcryptjs Version: ^2.4.3
 
